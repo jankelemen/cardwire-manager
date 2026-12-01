@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     pluginId: "cardwireManager"
@@ -96,7 +97,7 @@ PluginSettings {
                     anchors.verticalCenter: parent.verticalCenter
                 }
 
-                DankButton {
+                DButton {
                     id: refreshButton
 
                     text: CardwireService.refreshing ? "Refreshing" : "Refresh"
@@ -145,7 +146,7 @@ PluginSettings {
                         anchors.rightMargin: Theme.spacingM
                         spacing: Theme.spacingM
 
-                        DankIcon {
+                        DIcon {
                             name: modeRow.active ? "check_circle" : "tune"
                             color: modeRow.active ? Theme.primary : Theme.surfaceTextMedium
                             size: Theme.iconSize - 2

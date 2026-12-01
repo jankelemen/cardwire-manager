@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -48,7 +49,7 @@ PluginComponent {
             spacing: Theme.spacingXS
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 name: root.showError ? "warning" : "memory"
                 color: root.showError ? Theme.error : Theme.surfaceText
                 size: Theme.iconSize - 6
@@ -72,7 +73,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: root.showError ? "warning" : "memory"
                 color: root.showError ? Theme.error : Theme.surfaceText
                 size: Theme.iconSize - 6
@@ -106,7 +107,7 @@ PluginComponent {
                 anchors.horizontalCenter: parent.horizontalCenter
                 spacing: Theme.spacingM
 
-                DankIcon {
+                DIcon {
                     name: root.showError ? "warning" : "memory"
                     size: Theme.iconSizeLarge
                     color: root.showError ? Theme.error : Theme.primary
@@ -140,7 +141,7 @@ PluginComponent {
 
                 }
 
-                DankActionButton {
+                DActionButton {
                     id: closeButton
 
                     iconName: "close"
@@ -192,7 +193,7 @@ PluginComponent {
                             anchors.rightMargin: Theme.spacingM
                             spacing: Theme.spacingM
 
-                            DankIcon {
+                            DIcon {
                                 name: modeRow.active ? "check_circle" : "tune"
                                 color: modeRow.active ? Theme.primary : Theme.surfaceTextMedium
                                 size: Theme.iconSize
@@ -249,7 +250,7 @@ PluginComponent {
                 height: 40
                 spacing: Theme.spacingS
 
-                DankButton {
+                DButton {
                     text: CardwireService.refreshing ? "Refreshing" : "Refresh"
                     iconName: "refresh"
                     enabled: !CardwireService.refreshing
